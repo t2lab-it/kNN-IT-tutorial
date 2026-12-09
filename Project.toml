@@ -5,7 +5,7 @@ Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 SURD = "af3909fa-13be-4cc4-b82c-a37ee1bd47be"
 
 [sources]
-ITTools = {rev = "main", url = "https://github.com/t2lab-it/ITTools.jl.git"}
+ITTools = {path = "lib/ITTools"}
 SURD = {rev = "main", url = "https://github.com/tkrhsmt/SURD.jl.git"}
 
 [compat]
